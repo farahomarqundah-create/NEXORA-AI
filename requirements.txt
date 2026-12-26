@@ -1,0 +1,17 @@
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+langgraph
+chromadb
+streamlit
+python-dotenv
+pydantic
+pandas
+numpy
+scikit-learn
+matplotlib
+networkx
+pypdf
+mcp
+playwright
