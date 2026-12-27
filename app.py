@@ -9,7 +9,14 @@ from dotenv import load_dotenv
 # ==========================================
 
 load_dotenv()
-api_key = os.getenv("OPENAI_API_KEY")
+api_key = st.secretes("GROQ_API_KEY")
+from langchain_groq import ChatGroq
+
+llm = ChatGroq(
+   model="openai/gpt-oss-120b",
+    temperature=0,
+    api_key=api_key
+)
 
 # ==========================================
 # PAGE CONFIGURATION
